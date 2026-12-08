@@ -1,8 +1,1 @@
-{
-  "versionCode": 1,
-  "versionName": "0.1",
-  "url": "https://cdn.jsdelivr.net/gh/jianbin66/period-update@main/jingqi-v0.1.apk",
-  "notes": "v0.1：经期助手首版——全自动经期预测与提醒、排卵分析、日历标记、隐私锁、备份导出、4 套主题。",
-  "size": 54259,
-  "sha256": "3716893d2bf71d23f2a6ae645c93a4746cad4b0c664ab061b7460de0374f6797"
-}
+{"notes":"v0.2：卫生巾等随身物品提醒改成手机系统弹窗（点“已带”直接关闭）；自定义物品提醒，重复日期与时间分开选，默认经期前 3 天 08:00 提醒，可关闭；铃声、背景均可自定义导入；底部换成悬浮胶囊玻璃条；首页经期/卵泡期/排卵期/黄体期点开有注解；新增声明。","sha256":"b5fa74f7630873370fb5d1cb23ff00c27fe318a4a7f23c4da0658c45b5365d2d","size":402734,"url":"https://cdn.jsdelivr.net/gh/jianbin66/period-update@main/jingqi-v0.2.apk","versionCode":2,"versionName":"0.2"}
